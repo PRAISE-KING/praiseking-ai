@@ -39,5 +39,5 @@ I am a PLP-certified software developer passionate about building intelligent sy
 
 ### 📫 Connect With Me
 
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* Email: praiz7king@gmail.com
 * Portfolio: Coming Soon
